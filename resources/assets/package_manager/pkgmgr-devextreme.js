@@ -1,0 +1,9 @@
+import "@assets/plugins/jquery/jquery.min.js";
+import "@assets/plugins/devexpress/dx.all.js";
+import "@assets/plugins/devexpress/jzip.min.js";
+import "@assets/plugins/devexpress/polyfill.min.js";
+import "@assets/plugins/devexpress/jsPDF.js";
+import "@assets/plugins/devexpress/exceljs.min.js";
+import "@assets/plugins/devexpress/FileSaver.min.js";
+import "@assets/plugins/devexpress/dx.quill.js";
+import "@assets/plugins/devexpress/dx.aspdata.js";

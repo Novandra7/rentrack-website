@@ -1,0 +1,13 @@
+import "@assets/plugins/axios/axios.min.js";
+import "@assets/js/vendors/dom.js";
+import "@assets/js/vendors/tailwind-merge.js";
+import "@assets/js/vendors/lucide.js";
+import "@assets/js/vendors/alert.js";
+import "@assets/js/vendors/tippy.js";
+import "@assets/js/vendors/modal.js";
+import "@assets/js/components/base/theme-color.js";
+import "@assets/js/components/base/lucide.js";
+import "@assets/js/components/base/tippy.js";
+import "@assets/js/vendors/popper.js";
+import "@assets/js/vendors/simplebar.js";
+import "@assets/js/themes/raze.js";

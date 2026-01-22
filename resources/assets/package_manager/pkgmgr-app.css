@@ -1,0 +1,12 @@
+@import "@assets/css/vendors/litepicker.css";
+@import "@assets/css/vendors/tiny-slider.css";
+@import "@assets/css/vendors/tippy.css";
+@import "@assets/css/vendors/tom-select.css";
+@import "@assets/css/vendors/simplebar.css";
+@import "@assets/css/themes/raze.css";
+@import "@assets/css/app.css";
+@import "@assets/css/custom.css";
+@import "@assets/plugins/animate-css/animate.min.css";
+@import "@assets/plugins/sweetalert2/sweetalert2.min.css";
+@import "@assets/plugins/devexpress/dx.fluent.custom-scheme-fluent-deltapx.css";
+@import "@assets/plugins/devexpress/dx.datagrid.custom.css";
